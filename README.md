@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
 [![DuckDB](https://img.shields.io/badge/DuckDB-Latest-yellow.svg)](https://duckdb.org)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/ayushvarma7/DataGuard/blob/main/LICENSE)
 
 DataGuard is a lightweight, open-source data quality framework that helps data engineers catch schema changes, validate data quality, and track column-level lineage—all without expensive enterprise tools.
 
@@ -55,8 +55,8 @@ DataGuard is a lightweight, open-source data quality framework that helps data e
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/dataguard.git
-cd dataguard
+git clone https://github.com/ayushvarma7/DataGuard.git
+cd DataGuard
 
 # Create virtual environment
 python -m venv venv
@@ -65,6 +65,15 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 # Install dependencies
 pip install -e .
 ```
+
+### Install from PyPI
+
+```bash
+pip install dataguard-drift          # CLI + library
+pip install "dataguard-drift[ui]"    # + Streamlit dashboard
+```
+
+The import name and command stay `dataguard`.
 
 ### Basic Usage
 
@@ -277,7 +286,7 @@ pytest tests/test_schema.py -v
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) for details.
+Contributions are welcome! Please read our [issues](https://github.com/ayushvarma7/DataGuard/issues) for details.
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
@@ -289,7 +298,7 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/ayushvarma7/DataGuard/blob/main/LICENSE) file for details.
 
 ---
 
